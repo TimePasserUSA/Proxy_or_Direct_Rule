@@ -54,7 +54,7 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAHzUlEQVR4nO3dTZNUVxkA
 # 银行主域 (bankappgw/h5/appguard 等全部子域)
 2, za.group
 # ZA Invest 证券 (行情/交易/推送:8030)
-2, chainvest.group
+2, zainvest.group
 # 监控/埋点 (APM)
 2, zajourney.com
 # 静态资源 CDN
