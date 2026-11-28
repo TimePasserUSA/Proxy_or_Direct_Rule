@@ -12,11 +12,8 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAHzUlEQVR4nO3dTZNUVxkA
 # ---------- 中银香港 BOCHK / BoC Pay+ ----------
 2, bochk.com
 2, boccc.com.hk
-2, bochk01.etnet.com.hk
-2, bochk02.etnet.com.hk
-2, bochkapp01.etnet.com.hk
-2, bochk.yundzh.com
-2, saaszhhk.yundzh.com
+2, etnet.com.hk
+2, yundzh.com
 # 行情数据 (Refinitiv)
 2, trkd-hs.com
 
@@ -29,26 +26,16 @@ icon-dark = iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAHzUlEQVR4nO3dTZNUVxkA
 2, liveperson.net
 2, lpsnmedia.net
 
-# ---------- iFAST Global Bank / FSM ----------
-2, ifastgb.com
-2, fundsupermart.com
-2, igb-ai-cs-communication-app-prod.azurewebsites.net
-2, jylcpxrv.r.eu-west-2.awstrack.me
-# iFAST 客服聊天 (Teams 通道)
-2, go.trouter.teams.microsoft.com
-# iFAST 反欺诈 SDK (Zimperium zDefend)
-2, zimperium.com
-
 # ---------- Fusion Bank 富融银行 ----------
 2, fusionbank.com
 # 腾讯云香港推送 TPNS
-2, tpns.hk.tencent.com
+2, tencent.com
 
 # ---------- AlipayHK / Ant Bank HK ----------
 2, alipay.hk
 2, antbank.hk
 2, marmot-cloud.com
-2, myh2hk.alipay.com
+2, alipay.com
 
 # ---------- ZA Bank 众安银行 / ZA Invest ----------
 # 银行主域 (bankappgw/h5/appguard 等全部子域)
